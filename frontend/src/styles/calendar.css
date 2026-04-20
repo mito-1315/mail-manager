@@ -1,0 +1,76 @@
+/* Custom Calendar Styles */
+.rdp {
+  --rdp-cell-size: 40px;
+  --rdp-accent-color: #2563eb;
+  --rdp-background-color: #eff6ff;
+  margin: 0;
+}
+
+.rdp-months {
+  padding: 0;
+}
+
+.rdp-month {
+  margin: 0;
+  padding: 0;
+}
+
+.rdp-table {
+  margin: 0;
+  padding: 1rem;
+}
+
+.rdp-caption {
+  display: none;
+}
+
+.rdp-head_cell {
+  color: #6b7280;
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.5rem;
+}
+
+.rdp-cell {
+  padding: 2px;
+}
+
+.rdp-day {
+  width: var(--rdp-cell-size);
+  height: var(--rdp-cell-size);
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  transition: all 0.15s ease;
+  border: 2px solid transparent;
+}
+
+.rdp-day:hover:not(.rdp-day_disabled):not(.rdp-day_selected) {
+  background-color: #f3f4f6;
+  border-color: #e5e7eb;
+}
+
+.rdp-day_selected {
+  background-color: #2563eb !important;
+  color: white !important;
+  font-weight: 600;
+  box-shadow: 0 1px 3px rgba(37, 99, 235, 0.3);
+}
+
+.rdp-day_selected:hover {
+  background-color: #1d4ed8 !important;
+}
+
+.rdp-day_today:not(.rdp-day_selected) {
+  background-color: #fef3c7;
+  color: #92400e;
+  font-weight: 600;
+}
+
+.rdp-day_outside {
+  color: #d1d5db;
+}
+
+.rdp-day_disabled {
+  color: #e5e7eb;
+  cursor: not-allowed;
+}
