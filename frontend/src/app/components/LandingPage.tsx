@@ -45,7 +45,7 @@ export default function LandingPage() {
           </p>
 
           <div className="mt-8 pt-6 border-t border-gray-200">
-            <p className="text-sm text-gray-500">Built by Alex</p>
+            <p className="text-sm text-gray-500">Built by Mito</p>
           </div>
         </div>
 
@@ -90,7 +90,7 @@ export default function LandingPage() {
           </div>
         </footer>
 
-        <p className="mt-8 text-sm text-gray-500">Built by Alex</p>
+        <p className="mt-8 text-sm text-gray-500">Built by Mito</p>
       </div>
     </div>
   );
